@@ -3,7 +3,7 @@
 
 package:
   name: r-pkgdepends
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9cf7a4b0661761fa825d83a91eed5e22745a4d21c5a0406a1522b6beac858229
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
